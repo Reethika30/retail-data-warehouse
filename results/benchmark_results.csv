@@ -1,0 +1,13 @@
+query,schema,avg_ms,min_ms,max_ms,rows_returned,iterations
+Q1: Monthly Revenue by Category,star,46.531,44.777,49.509,96,5
+Q1: Monthly Revenue by Category,snowflake,53.395,51.968,54.588,96,5
+Q2: Top Customers by Region,star,129.092,126.129,131.363,50,5
+Q2: Top Customers by Region,snowflake,144.894,140.474,147.263,50,5
+Q3: Store Performance by Quarter,star,103.996,101.074,108.848,96,5
+Q3: Store Performance by Quarter,snowflake,117.074,114.927,118.792,96,5
+Q4: Promotion Effectiveness,star,23.127,22.033,24.437,48,5
+Q4: Promotion Effectiveness,snowflake,26.031,25.044,26.516,48,5
+Q5: Supplier Profitability,star,61.954,59.76,64.655,10,5
+Q5: Supplier Profitability,snowflake,81.426,77.918,86.141,10,5
+Q6: Cross-Category Basket,star,125.055,124.127,127.633,20,5
+Q6: Cross-Category Basket,snowflake,146.506,137.933,173.828,20,5

@@ -1,0 +1,233 @@
+{
+  "benchmark": [
+    {
+      "query": "Q1: Monthly Revenue by Category",
+      "schema": "star",
+      "avg_ms": 46.531,
+      "min_ms": 44.777,
+      "max_ms": 49.509,
+      "rows_returned": 96,
+      "iterations": 5
+    },
+    {
+      "query": "Q1: Monthly Revenue by Category",
+      "schema": "snowflake",
+      "avg_ms": 53.395,
+      "min_ms": 51.968,
+      "max_ms": 54.588,
+      "rows_returned": 96,
+      "iterations": 5
+    },
+    {
+      "query": "Q2: Top Customers by Region",
+      "schema": "star",
+      "avg_ms": 129.092,
+      "min_ms": 126.129,
+      "max_ms": 131.363,
+      "rows_returned": 50,
+      "iterations": 5
+    },
+    {
+      "query": "Q2: Top Customers by Region",
+      "schema": "snowflake",
+      "avg_ms": 144.894,
+      "min_ms": 140.474,
+      "max_ms": 147.263,
+      "rows_returned": 50,
+      "iterations": 5
+    },
+    {
+      "query": "Q3: Store Performance by Quarter",
+      "schema": "star",
+      "avg_ms": 103.996,
+      "min_ms": 101.074,
+      "max_ms": 108.848,
+      "rows_returned": 96,
+      "iterations": 5
+    },
+    {
+      "query": "Q3: Store Performance by Quarter",
+      "schema": "snowflake",
+      "avg_ms": 117.074,
+      "min_ms": 114.927,
+      "max_ms": 118.792,
+      "rows_returned": 96,
+      "iterations": 5
+    },
+    {
+      "query": "Q4: Promotion Effectiveness",
+      "schema": "star",
+      "avg_ms": 23.127,
+      "min_ms": 22.033,
+      "max_ms": 24.437,
+      "rows_returned": 48,
+      "iterations": 5
+    },
+    {
+      "query": "Q4: Promotion Effectiveness",
+      "schema": "snowflake",
+      "avg_ms": 26.031,
+      "min_ms": 25.044,
+      "max_ms": 26.516,
+      "rows_returned": 48,
+      "iterations": 5
+    },
+    {
+      "query": "Q5: Supplier Profitability",
+      "schema": "star",
+      "avg_ms": 61.954,
+      "min_ms": 59.76,
+      "max_ms": 64.655,
+      "rows_returned": 10,
+      "iterations": 5
+    },
+    {
+      "query": "Q5: Supplier Profitability",
+      "schema": "snowflake",
+      "avg_ms": 81.426,
+      "min_ms": 77.918,
+      "max_ms": 86.141,
+      "rows_returned": 10,
+      "iterations": 5
+    },
+    {
+      "query": "Q6: Cross-Category Basket",
+      "schema": "star",
+      "avg_ms": 125.055,
+      "min_ms": 124.127,
+      "max_ms": 127.633,
+      "rows_returned": 20,
+      "iterations": 5
+    },
+    {
+      "query": "Q6: Cross-Category Basket",
+      "schema": "snowflake",
+      "avg_ms": 146.506,
+      "min_ms": 137.933,
+      "max_ms": 173.828,
+      "rows_returned": 20,
+      "iterations": 5
+    }
+  ],
+  "complexity": [
+    {
+      "query": "Q1: Monthly Revenue by Category",
+      "schema": "star",
+      "joins": 2,
+      "tables_involved": 3,
+      "sql_length": 421
+    },
+    {
+      "query": "Q1: Monthly Revenue by Category",
+      "schema": "snowflake",
+      "joins": 4,
+      "tables_involved": 5,
+      "sql_length": 587
+    },
+    {
+      "query": "Q2: Top Customers by Region",
+      "schema": "star",
+      "joins": 1,
+      "tables_involved": 2,
+      "sql_length": 406
+    },
+    {
+      "query": "Q2: Top Customers by Region",
+      "schema": "snowflake",
+      "joins": 6,
+      "tables_involved": 7,
+      "sql_length": 769
+    },
+    {
+      "query": "Q3: Store Performance by Quarter",
+      "schema": "star",
+      "joins": 2,
+      "tables_involved": 3,
+      "sql_length": 425
+    },
+    {
+      "query": "Q3: Store Performance by Quarter",
+      "schema": "snowflake",
+      "joins": 6,
+      "tables_involved": 7,
+      "sql_length": 723
+    },
+    {
+      "query": "Q4: Promotion Effectiveness",
+      "schema": "star",
+      "joins": 2,
+      "tables_involved": 3,
+      "sql_length": 455
+    },
+    {
+      "query": "Q4: Promotion Effectiveness",
+      "schema": "snowflake",
+      "joins": 4,
+      "tables_involved": 5,
+      "sql_length": 621
+    },
+    {
+      "query": "Q5: Supplier Profitability",
+      "schema": "star",
+      "joins": 1,
+      "tables_involved": 2,
+      "sql_length": 479
+    },
+    {
+      "query": "Q5: Supplier Profitability",
+      "schema": "snowflake",
+      "joins": 6,
+      "tables_involved": 7,
+      "sql_length": 848
+    },
+    {
+      "query": "Q6: Cross-Category Basket",
+      "schema": "star",
+      "joins": 3,
+      "tables_involved": 4,
+      "sql_length": 621
+    },
+    {
+      "query": "Q6: Cross-Category Basket",
+      "schema": "snowflake",
+      "joins": 7,
+      "tables_involved": 8,
+      "sql_length": 966
+    }
+  ],
+  "storage": {
+    "star": {
+      "dim_date": 731,
+      "dim_product": 468,
+      "dim_customer": 2000,
+      "dim_store": 25,
+      "dim_promotion": 40,
+      "fact_sales": 100000
+    },
+    "snowflake": {
+      "dim_date_sf": 731,
+      "dim_product_sf": 468,
+      "dim_customer_sf": 2000,
+      "dim_store_sf": 25,
+      "dim_promotion_sf": 40,
+      "fact_sales_sf": 100000,
+      "dim_region": 5,
+      "dim_country": 12,
+      "dim_state_province": 22,
+      "dim_city": 31,
+      "dim_category": 8,
+      "dim_subcategory": 36,
+      "dim_supplier": 10,
+      "dim_brand": 20,
+      "dim_customer_segment": 5,
+      "dim_loyalty_tier": 5
+    }
+  },
+  "config": {
+    "num_products": 500,
+    "num_customers": 2000,
+    "num_stores": 25,
+    "num_sales": 100000,
+    "iterations": 5
+  }
+}
